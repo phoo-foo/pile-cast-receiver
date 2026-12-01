@@ -1,0 +1,1 @@
+import{A as e,C as t,G as n,Q as r,X as i,j as a,vt as o,x as s}from"../chunks/BRKBR7Vc.js";import"../chunks/xihTtKlq.js";var c=o({ssr:()=>!1});function l(o,c){var l=a();s(`1sqxkyh`,e=>{n(()=>{i.title=`Pile`})}),t(r(l),()=>c.children),e(o,l)}export{l as component,c as universal};
